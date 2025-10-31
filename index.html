@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chillsey - Stay Fresh, Stay Confident</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * {
+            scroll-behavior: smooth;
+        }
+
+        .line-clamp-2 {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateX(100%);
+            }
+
+            to {
+                transform: translateX(0);
+            }
+        }
+
+        .slide-in {
+            animation: slideIn 0.3s ease-out;
+        }
+
+        .fade-in {
+            animation: fadeIn 0.3s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-[#EFE7DA]">
+    <!-- Header -->
+    <header class="bg-[#B29079] text-white sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-4 py-2">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <img src="Logo.png" alt="Chillsey logo"
+                        class="h-16 w-16 md:h-20 md:w-20 object-contain drop-shadow" />
+                    <div>
+                        <h1 class="text-2xl font-bold">Chillsey</h1>
+                        <p class="text-sm text-[#FADCD7]">Stay Fresh, Stay Confident</p>
+                    </div>
+                </div>
+
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="bg-[#B29079] hover:bg-[#C1B6A4] text-[#5B4B49] px-4 py-2 rounded-lg transition-colors font-semibold">Home</a>
+                    <a href="#highlights" class="bg-[#B29079] hover:bg-[#C1B6A4] text-[#5B4B49] px-4 py-2 rounded-lg transition-colors font-semibold">Highlights</a>
+                    <a href="#about" class="bg-[#B29079] hover:bg-[#C1B6A4] text-[#5B4B49] px-4 py-2 rounded-lg transition-colors font-semibold">About</a>
+                    <a href="#contact" class="bg-[#B29079] hover:bg-[#C1B6A4] text-[#5B4B49] px-4 py-2 rounded-lg transition-colors font-semibold">Contact</a>
+                </nav>
+
+                <a href="#contact"
+                    class="bg-[#B29079] hover:bg-[#C1B6A4] text-[#5B4B49] px-4 py-2 rounded-lg transition-colors font-semibold">
+                    Get in Touch
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Posters Carousel Banner -->
+    <section id="banner" class="relative overflow-hidden bg-[#F6F5EC]">
+        <div class="relative w-full h-80 md:h-[650px]">
+            <div id="carousel-track" class="flex h-full w-full transition-transform duration-700 ease-out"
+                style="transform: translateX(0%)"></div>
+
+            <!-- Controls -->
+            <button id="carousel-prev" aria-label="Previous"
+                class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/70 hover:bg-white text-[#5B4B49] rounded-full p-2 shadow-md">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15 18 9 12 15 6" />
+                </svg>
+            </button>
+            <button id="carousel-next" aria-label="Next"
+                class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/70 hover:bg-white text-[#5B4B49] rounded-full p-2 shadow-md">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="9 18 15 12 9 6" />
+                </svg>
+            </button>
+
+            <!-- Dots -->
+            <div id="carousel-dots" class="absolute bottom-3 left-1/2 -translate-x-1/2 flex items-center space-x-2">
+            </div>
+        </div>
+    </section>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-gradient-to-br from-[#EFE7DA] to-[#C1B6A4] text-[#5B4B49] py-20">
+        <div class="container mx-auto px-6 md:px-12 max-w-6xl">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8 pt-6">
+                    <h2 class="text-5xl md:text-6xl font-bold leading-tight">
+                        Your Comfort,<br>
+                        <span class="text-[#B29079]">Our Priority</span>
+                    </h2>
+                    <p class="text-xl text-[#5B4B49]">
+                        Experience premium sanitary protection designed for modern women. Stay fresh, stay confident, every single day.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#about"
+                            class="bg-[#B29079] hover:bg-[#C1B6A4] text-[#F6F5EC] px-8 py-3 rounded-lg font-semibold transition-all transform hover:scale-105 shadow-lg">
+                            Learn More
+                        </a>
+                        <a href="#promotions"
+                            class="bg-[#B29079] hover:bg-[#C1B6A4] text-[#F6F5EC] px-8 py-3 rounded-lg font-semibold transition-all transform hover:scale-105 shadow-lg hover:shadow-xl">
+                            Explore Highlights
+                        </a>
+                    </div>
+                    <div class="grid grid-cols-3 gap-6 pt-8">
+                        <div class="flex flex-col items-center text-center gap-2">
+                            <svg class="h-8 w-8 text-[#B29079]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2l2 7h7l-5.5 4.5L18 21l-6-4.5L6 21l2.5-7.5L3 9h7z" />
+                            </svg>
+                            <p class="text-sm text-[#5B4B49]">Ultra Soft</p>
+                        </div>
+                        <div class="flex flex-col items-center text-center gap-2">
+                            <svg class="h-8 w-8 text-[#C1B6A4]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            </svg>
+                            <p class="text-sm text-[#5B4B49]">Leak Proof</p>
+                        </div>
+                        <div class="flex flex-col items-center text-center gap-2">
+                            <svg class="h-8 w-8 text-[#B29079]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2v6m0 6v6m-9-9h6m6 0h6" />
+                                <circle cx="12" cy="12" r="3" />
+                            </svg>
+                            <p class="text-sm text-[#5B4B49]">Eco Friendly</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hidden md:block">
+                    <img src="Day Pads.jpeg" alt="Confident woman"
+                        class="rounded-2xl shadow-2xl w-full h-[500px] object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotions Section -->
+    <section id="promotions" class="py-20 bg-[#E1DACA]">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold text-[#5B4B49] mb-4">Current Promotions</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Don’t miss these limited-time offers designed to keep you comfortable and confident.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Promo 1 -->
+                <div class="bg-gray-50 rounded-2xl shadow-lg overflow-hidden border border-gray-200">
+                    <img src="Sales.jpeg" alt="Buy 2 Get 1 Free" class="w-full h-40 md:h-48 object-cover">
+                    <div class="p-6 space-y-3">
+                        <span
+                            class="inline-block bg-[#B29079] text-[#F6F5EC] px-3 py-1 rounded-full text-sm font-semibold">Limited
+                            Time</span>
+                        <h3 class="text-xl font-bold text-[#5B4B49]">Buy 2, Get 3 Free</h3>
+                        <p class="text-gray-600">Get 3 Exclusive Chillsey Pouches with Purchases.</p>
+                        <div class="pt-2 text-sm text-gray-500">Ends soon</div>
+                        <a href="#contact"
+                            class="inline-block mt-2 bg-[#B29079] hover:bg-[#C1B6A4] text-[#F6F5EC] px-4 py-2 rounded-lg font-semibold transition-colors">Claim
+                            Offer</a>
+                    </div>
+                </div>
+
+                <!-- Promo 2 -->
+                <div class="bg-gray-50 rounded-2xl shadow-lg overflow-hidden border border-gray-200">
+                    <img src="Promotion.jpeg"
+                        alt="Free Shipping Over $25" class="w-full h-40 md:h-48 object-cover">
+                    <div class="p-6 space-y-3">
+                        <span
+                            class="inline-block bg-[#B29079] text-[#F6F5EC] px-3 py-1 rounded-full text-sm font-semibold">New</span>
+                        <h3 class="text-xl font-bold text-[#5B4B49]">Women's Day Special</h3>
+                        <p class="text-gray-600">Free Customised Bottles with Purchases.
+                        </p>
+                        <div class="pt-2 text-sm text-gray-500">Women's Day Only!</div>
+                        <a href="#contact"
+                            class="inline-block mt-2 bg-[#B29079] hover:bg-[#C1B6A4] text-[#F6F5EC] px-4 py-2 rounded-lg font-semibold transition-colors">Learn
+                            More</a>
+                    </div>
+                </div>
+
+                <!-- Promo 3 -->
+                <div class="bg-gray-50 rounded-2xl shadow-lg overflow-hidden border border-gray-200">
+                    <img src="Promotion 2.jpeg"
+                        alt="Starter Set Discount" class="w-full h-40 md:h-48 object-cover">
+                    <div class="p-6 space-y-3">
+                        <span
+                            class="inline-block bg-[#B29079] text-[#F6F5EC] px-3 py-1 rounded-full text-sm font-semibold">Bundle</span>
+                        <h3 class="text-xl font-bold text-[#5B4B49]">Seasonal Chillsey Gift Box</h3>
+                        <p class="text-gray-600">Exclusive 50 boxes only!</p>
+                        <div class="pt-2 text-sm text-gray-500">Get it while stocks last!</div>
+                        <a href="#contact"
+                            class="inline-block mt-2 bg-[#B29079] hover:bg-[#C1B6A4] text-[#F6F5EC] px-4 py-2 rounded-lg font-semibold transition-colors">Get
+                            Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#contact"
+                    class="inline-block bg-[#FADCD7] hover:bg-[#F7EAE9] text-[#5B4B49] px-8 py-3 rounded-lg font-semibold shadow-lg transition-colors">Have
+                    a question? Contact us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pop Mart Showcase -->
+    <section id="popmart" class="pb-20 bg-[#F6F5EC]">
+        <div class="max-w-3xl mx-auto flex flex-col items-center py-8 px-4">
+            <h2 class="text-4xl md:text-5xl font-bold text-[#5B4B49] text-center">POP MART Showcase</h2>
+            <p class="text-lg text-gray-600 leading-relaxed max-w-2xl text-center mt-4">
+                Discover the world of designer art toys and blind box collectibles from POP MART. From beloved series to exclusive drops, explore creative designs that spark joy.
+            </p>
+            <a href="https://www.popmart.com/my/pop-now/list?..." target="_blank" rel="noopener noreferrer" class="inline-block bg-[#B29079] hover:bg-[#C1B6A4] text-[#F6F5EC] px-8 py-3 rounded-lg font-semibold transition-all shadow-lg mb-8 mt-4">
+                Visit Official POP MART
+            </a>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-8 mt-6">
+                <img src="Popmart photo.jpeg" alt="POP MART banner" class="w-full max-w-xs md:max-w-md rounded-2xl shadow-xl object-contain h-[300px] md:h-[380px]" />
+                <img src="Popmart photo 2.jpeg" alt="POP MART banner 2" class="w-full max-w-xs md:max-w-md rounded-2xl shadow-xl object-contain h-[300px] md:h-[380px]" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights Section -->
+    <section id="highlights" class="py-20 bg-[#EFE7DA]">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold text-[#5B4B49] mb-4">Why You'll Love Chillsey</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto mb-8">
+                    Premium comfort, thoughtful design, and confidence for your every day.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="Cotton soft.jpeg" alt="Comfort first" class="w-full h-56 object-cover">
+                    <div class="p-6 space-y-3">
+                        <h3 class="text-xl font-bold text-[#5B4B49]">Feather-Soft Comfort</h3>
+                        <p class="text-gray-600">Silky, breathable topsheets keep you comfortable and fresh all day.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="Protection.jpeg"
+                        alt="Reliable protection" class="w-full h-56 object-cover">
+                    <div class="p-6 space-y-3">
+                        <h3 class="text-xl font-bold text-[#5B4B49]">Reliable Protection</h3>
+                        <p class="text-gray-600">Advanced leak-guard channels for dependable, discreet coverage.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="Thoughtful Materials.jpeg" alt="Sustainably made" class="w-full h-56 object-cover">
+                    <div class="p-6 space-y-3">
+                        <h3 class="text-xl font-bold text-[#5B4B49]">Consciously Made</h3>
+                        <p class="text-gray-600">Thoughtful materials and processes with the planet in mind.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#contact"
+                    class="inline-block bg-[#B29079] hover:bg-[#C1B6A4] text-[#F6F5EC] px-8 py-3 rounded-lg font-semibold shadow-lg transition-colors">Talk
+                    to Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-[#E1DACA]">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-[#5B4B49] mb-4">Why Choose Chillsey?</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    We are committed to providing women with the highest quality sanitary protection that keeps you
+                    comfortable, confident, and worry-free.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div
+                    class="text-center p-6 rounded-xl bg-gradient-to-br from-[#5B4B49] to-[#3E3332] text-white shadow-lg">
+                    <div class="bg-[#FADCD7] w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="h-8 w-8 text-white" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Comfort First</h3>
+                    <p class="text-gray-200">Ultra-soft materials designed to feel gentle against your skin all day
+                        long.</p>
+                </div>
+
+                <div
+                    class="text-center p-6 rounded-xl bg-gradient-to-br from-[#5B4B49] to-[#3E3332] text-white shadow-lg">
+                    <div class="bg-[#FADCD7] w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="h-8 w-8 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Maximum Protection</h3>
+                    <p class="text-gray-200">Advanced leak-guard technology keeps you protected and confident.</p>
+                </div>
+
+                <div
+                    class="text-center p-6 rounded-xl bg-gradient-to-br from-[#5B4B49] to-[#3E3332] text-white shadow-lg">
+                    <div class="bg-[#FADCD7] w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="h-8 w-8 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 2v6m0 6v6m-9-9h6m6 0h6" />
+                            <circle cx="12" cy="12" r="3" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Eco-Friendly</h3>
+                    <p class="text-gray-200">Made with sustainable materials that are better for you and the planet.</p>
+                </div>
+
+                <div
+                    class="text-center p-6 rounded-xl bg-gradient-to-br from-[#5B4B49] to-[#3E3332] text-white shadow-lg">
+                    <div class="bg-[#FADCD7] w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="h-8 w-8 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="12" cy="8" r="7" />
+                            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Trusted Quality</h3>
+                    <p class="text-gray-200">Dermatologically tested and approved by women worldwide.</p>
+                </div>
+            </div>
+
+            <div class="mt-20 grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="Mission.jpeg"
+                        alt="Woman smiling confidently" class="rounded-2xl shadow-2xl w-full h-96 object-cover">
+                </div>
+                <div class="space-y-6">
+                    <h3 class="text-3xl font-bold text-[#5B4B49]">Our Mission</h3>
+                    <p class="text-gray-600 text-lg leading-relaxed">
+                        At Chillsey, we believe every woman deserves to feel comfortable and confident during her
+                        period. Our mission is to provide high-quality, reliable sanitary products that support women in
+                        living their lives without limitations.
+                    </p>
+                    <p class="text-gray-600 text-lg leading-relaxed">
+                        We combine innovative design with sustainable practices to create products that are good for you
+                        and good for the environment. Join thousands of women worldwide who trust Chillsey for their
+                        period care needs.
+                    </p>
+                    <div class="flex items-center space-x-4 pt-4">
+                        <div class="text-center">
+                            <p class="text-4xl font-bold text-[#5B4B49]">100K+</p>
+                            <p class="text-gray-600">Happy Customers</p>
+                        </div>
+                        <div class="w-px h-16 bg-gray-300"></div>
+                        <div class="text-center">
+                            <p class="text-4xl font-bold text-[#5B4B49]">50+</p>
+                            <p class="text-gray-600">Countries</p>
+                        </div>
+                        <div class="w-px h-16 bg-gray-300"></div>
+                        <div class="text-center">
+                            <p class="text-4xl font-bold text-[#5B4B49]">4.9★</p>
+                            <p class="text-gray-600">Average Rating</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gradient-to-br from-[#5B4B49] to-[#3E3332] text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Get In Touch</h2>
+                <p class="text-xl text-gray-200 max-w-2xl mx-auto">
+                    Have questions or feedback? We would love to hear from you. Our team is here to help!
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 max-w-6xl mx-auto">
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-6">Contact Information</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-[#FADCD7] p-3 rounded-lg">
+                                    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path
+                                            d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                        <polyline points="22,6 12,13 2,6" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-1">Email Us</h4>
+                                    <p class="text-gray-200">support@chillsey.com</p>
+                                    <p class="text-gray-200">orders@chillsey.com</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-[#FADCD7] p-3 rounded-lg">
+                                    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path
+                                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-1">Call Us</h4>
+                                    <p class="text-gray-200">1-800-CHILLSEY</p>
+                                    <p class="text-gray-200">Mon-Fri: 9AM - 6PM EST</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-[#FADCD7] p-3 rounded-lg">
+                                    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                        <circle cx="12" cy="10" r="3" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg mb-1">Visit Us</h4>
+                                    <p class="text-gray-200">123 Wellness Avenue</p>
+                                    <p class="text-gray-200">New York, NY 10001</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6">
+                        <h4 class="font-bold text-xl mb-4">Customer Support Hours</h4>
+                        <div class="space-y-2 text-gray-200">
+                            <div class="flex justify-between">
+                                <span>Monday - Friday:</span>
+                                <span class="font-semibold">9:00 AM - 6:00 PM</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Saturday:</span>
+                                <span class="font-semibold">10:00 AM - 4:00 PM</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Sunday:</span>
+                                <span class="font-semibold">Closed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 shadow-2xl">
+                    <form id="contact-form" class="space-y-6">
+                        <h3 class="text-2xl font-bold text-[#5B4B49] mb-6">Send Us a Message</h3>
+
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Your Name *</label>
+                            <input type="text" required
+                                class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#FADCD7] focus:outline-none text-gray-900"
+                                placeholder="Jane Doe">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Email Address *</label>
+                            <input type="email" required
+                                class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#FADCD7] focus:outline-none text-gray-900"
+                                placeholder="jane@example.com">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Subject *</label>
+                            <input type="text" required
+                                class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#FADCD7] focus:outline-none text-gray-900"
+                                placeholder="How can we help?">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Message *</label>
+                            <textarea required rows="5"
+                                class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#FADCD7] focus:outline-none text-gray-900 resize-none"
+                                placeholder="Tell us what's on your mind..."></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full bg-[#FADCD7] hover:bg-[#F7EAE9] text-white px-6 py-4 rounded-lg font-bold text-lg transition-all shadow-lg flex items-center justify-center space-x-2">
+                            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13" />
+                                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                            </svg>
+                            <span>Send Message</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#C1B6A4] text-[#5B4B49] py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <svg class="h-8 w-8 fill-[#FADCD7] text-[#FADCD7]" viewBox="0 0 24 24">
+                            <path
+                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                        </svg>
+                        <div>
+                            <h3 class="text-xl font-bold">Chillsey</h3>
+                            <p class="text-sm text-[#FADCD7]">Stay Fresh, Stay Confident</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        Premium sanitary products designed for the modern woman. Comfort, confidence, and quality in
+                        every product.
+                    </p>
+                    <div class="flex space-x-3">
+                        <a href="#" class="bg-[#B29079] p-2 rounded-full hover:bg-[#C1B6A4] transition-colors"> <svg
+                                class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="bg-[#B29079] p-2 rounded-full hover:bg-[#C1B6A4] transition-colors"> <svg
+                                class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" stroke="white"
+                                    stroke-width="2" fill="none" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="white" stroke-width="2" />
+                            </svg>
+                        </a>
+                        <a href="#" class="bg-[#B29079] p-2 rounded-full hover:bg-[#C1B6A4] transition-colors"> <svg
+                                class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="bg-[#B29079] p-2 rounded-full hover:bg-[#C1B6A4] transition-colors"> <svg
+                                class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                <rect x="2" y="9" width="4" height="12" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-[#B29079] hover:text-[#5B4B49] transition-colors">Home</a></li>
+                        <li><a href="#highlights"
+                                class="text-[#B29079] hover:text-[#5B4B49] transition-colors">Highlights</a></li>
+                        <li><a href="#about" class="text-[#B29079] hover:text-[#5B4B49] transition-colors">About Us</a>
+                        </li>
+                        <li><a href="#contact" class="text-[#B29079] hover:text-[#5B4B49] transition-colors">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Explore</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="text-[#B29079] hover:text-[#5B4B49] transition-colors">Our Story</a>
+                        </li>
+                        <li><a href="#highlights"
+                                class="text-[#B29079] hover:text-[#5B4B49] transition-colors">Features</a></li>
+                        <li><a href="#contact" class="text-[#B29079] hover:text-[#5B4B49] transition-colors">Contact</a>
+                        </li>
+                        <li><a href="#" class="text-[#B29079] hover:text-[#5B4B49] transition-colors">Media Kit</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Newsletter</h4>
+                    <p class="text-gray-300 mb-4">Subscribe to get special offers and updates!</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email"
+                            class="flex-1 px-4 py-2 rounded-l-lg text-gray-900 focus:outline-none">
+                        <button
+                            class="bg-[#FADCD7] hover:bg-[#F7EAE9] px-4 py-2 rounded-r-lg font-semibold transition-colors">Join</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-[#B29079] pt-8 text-center">
+                <p class="text-gray-300">
+                    &copy; <span id="year"></span> Chillsey. All rights reserved. | Privacy Policy | Terms of Service
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Promotional site: no purchasing UI or modals -->
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Posters carousel
+        const posterImages = [
+            'Chillsey Poster.png',
+            'Chillsey Poster 2.png',
+        ];
+
+        const track = document.getElementById('carousel-track');
+        const dotsContainer = document.getElementById('carousel-dots');
+        const prevBtn = document.getElementById('carousel-prev');
+        const nextBtn = document.getElementById('carousel-next');
+
+        let currentSlide = 0;
+        let autoplayTimer = null;
+
+        function renderCarousel() {
+            track.innerHTML = posterImages.map(src => `
+                <div class="h-full w-full basis-full flex-none relative">
+                    <div class="absolute inset-0 bg-center bg-cover" style="background-image: url('${src}')"></div>
+                    <img src="${src}" alt="Chillsey poster" class="w-full h-full object-contain bg-gray-200" loading="lazy" />
+                </div>
+            `).join('');
+
+            dotsContainer.innerHTML = posterImages.map((_, idx) => `
+                <button class="h-2.5 w-2.5 rounded-full ${idx === 0 ? 'bg-[#5B4B49]' : 'bg-white/70'} border border-white/80 shadow" aria-label="Go to slide ${idx + 1}" data-dot-index="${idx}"></button>
+            `).join('');
+        }
+
+        function goToSlide(index) {
+            const total = posterImages.length;
+            currentSlide = (index + total) % total;
+            const offset = -currentSlide * 100;
+            track.style.transform = `translateX(${offset}%)`;
+            Array.from(dotsContainer.children).forEach((dot, i) => {
+                dot.classList.toggle('bg-[#5B4B49]', i === currentSlide);
+                dot.classList.toggle('bg-white/70', i !== currentSlide);
+            });
+        }
+
+        function nextSlide() { goToSlide(currentSlide + 1); }
+        function prevSlide() { goToSlide(currentSlide - 1); }
+
+        function startAutoplay() {
+            stopAutoplay();
+            autoplayTimer = setInterval(nextSlide, 5000);
+        }
+
+        function stopAutoplay() {
+            if (autoplayTimer) clearInterval(autoplayTimer);
+            autoplayTimer = null;
+        }
+
+        function initCarousel() {
+            renderCarousel();
+            goToSlide(0);
+            startAutoplay();
+
+            nextBtn.addEventListener('click', () => { nextSlide(); startAutoplay(); });
+            prevBtn.addEventListener('click', () => { prevSlide(); startAutoplay(); });
+
+            dotsContainer.addEventListener('click', (e) => {
+                const target = e.target.closest('button[data-dot-index]');
+                if (!target) return;
+                const idx = parseInt(target.getAttribute('data-dot-index'));
+                goToSlide(idx);
+                startAutoplay();
+            });
+
+            const bannerEl = document.getElementById('banner');
+            bannerEl.addEventListener('mouseenter', stopAutoplay);
+            bannerEl.addEventListener('mouseleave', startAutoplay);
+        }
+
+        initCarousel();
+
+        // Contact form
+        document.getElementById('contact-form').onsubmit = (e) => {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            e.target.reset();
+        };
+    </script>
+    <!-- Back to Top Button -->
+    <button id="backToTopBtn" aria-label="Back to top" class="hidden fixed bottom-6 right-6 z-50 bg-[#B29079]/90 hover:bg-[#B29079] text-[#F6F5EC] rounded-full p-4 shadow-lg transition-all duration-200">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+      </svg>
+    </button>
+
+    <script>
+      // Show/hide back to top button
+      const topBtn = document.getElementById('backToTopBtn');
+      window.addEventListener('scroll', () => {
+        if(window.scrollY > 300) { topBtn.classList.remove('hidden'); }
+        else { topBtn.classList.add('hidden'); }
+      });
+      topBtn.addEventListener('click', () => {
+        window.scrollTo({top: 0, behavior: 'smooth'});
+      });
+    </script>
+</body>
+
+</html>
